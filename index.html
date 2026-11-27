@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>My Website</title>
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+</head>
+<body class="d-flex flex-column min-vh-100">
+
+  <nav class="navbar navbar-expand-lg navbar-dark bg-primary">
+    <div class="container-fluid">
+      <a class="navbar-brand fw-semibold" href="#">
+        <i class="bi bi-code-slash me-2"></i>My website
+      </a>
+
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+              data-bs-target="#mainNav" aria-controls="mainNav"
+              aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="mainNav">
+        <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+          <li class="nav-item">
+            <a class="nav-link active" aria-current="page" href="#"><i class="bi bi-house-door me-1"></i>Home</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#about"><i class="bi bi-info-circle me-1"></i>About</a>
+          </li>
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" role="button"
+               data-bs-toggle="dropdown" aria-expanded="false">
+              <i class="bi bi-stars me-1"></i>Skills
+            </a>
+            <ul class="dropdown-menu">
+              <li><a class="dropdown-item" href="#skills"><i class="bi bi-filetype-html me-2"></i>HTML &amp; CSS</a></li>
+              <li><a class="dropdown-item" href="#skills"><i class="bi bi-bootstrap me-2"></i>Bootstrap</a></li>
+              <li><hr class="dropdown-divider"></li>
+              <li><a class="dropdown-item" href="#skills"><i class="bi bi-github me-2"></i>Git &amp; GitHub</a></li>
+            </ul>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link disabled" aria-disabled="true">Disabled</a>
+          </li>
+        </ul>
+
+        <flex" role="search">
+          <input class="form-form class="d-control me-2" type="search" placeholder="Search" aria-label="Search">
+          <button class="btn btn-light" type="submit"><i class="bi bi-search me-1"></i>Search</button>
+        </form>
+      </div>
+    </div>
+  </nav>
+
+  <header class="bg-light border-bottom py-5" id="about">
+    <div class="container text-center">
+      <h1 class="display-4 fw-bold text-primary">Welcome to My Website</h1>
+      <p class="lead text-secondary mx-auto" style="max-width: 640px;">
+        A responsive website built with Bootstrap 5. Explore what I am learning
+        in web development, from clean layouts to mobile-friendly design.
+      </p>
+      <a href="#skills" class="btn btn-primary btn-lg mt-2">
+        <i class="bi bi-arrow-down-circle me-2"></i>Explore skills
+      </a>
+    </div>
+  </header>
+
+  <main class="container my-5 flex-grow-1" id="skills">
+    <h2 class="text-center fw-bold mb-4">What I Work On</h2>
+
+    <div class="row g-4">
+      <div class="col-12 col-md-6 col-lg-4">
+        <div class="card h-100 shadow-sm">
+          <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=800&q=60"
+               class="card-img-top" alt="Laptop with code on screen" style="height: 220px; object-fit: cover;">
+          <div class="card-body d-flex flex-column">
+            <h5 class="card-title fw-bold text-primary">
+              <i class="bi bi-filetype-html me-2"></i>HTML &amp; CSS
+            </h5>
+            <p class="card-text text-secondary fs-6">
+              I build the structure and style of web pages using semantic HTML
+              and modern CSS, including Flexbox for layout.
+            </p>
+            <a href="#" class="btn btn-primary mt-auto align-self-start">
+              <i class="bi bi-info-circle me-2"></i>More info
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-12 col-md-6 col-lg-4">
+        <div class="card h-100 shadow-sm">
+          <img src="https://images.unsplash.com/photo-1507238691740-187a5b1d37b8?auto=format&fit=crop&w=800&q=60"
+               class="card-img-top" alt="Responsive design on multiple devices" style="height: 220px; object-fit: cover;">
+          <div class="card-body d-flex flex-column">
+            <h5 class="card-title fw-bold text-success">
+              <i class="bi bi-bootstrap me-2"></i>Bootstrap 5
+            </h5>
+            <p class="card-text text-secondary fs-6">
+              I use the Bootstrap grid, components and utility classes to create
+              websites that work on mobile, tablet and desktop.
+            </p>
+            <a href="#" class="btn btn-success mt-auto align-self-start">
+              <i class="bi bi-phone me-2"></i>See responsive demo
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-12 col-md-6 col-lg-4 mx-md-auto mx-lg-0">
+        <div class="card h-100 shadow-sm">
+          <img src="https://images.unsplash.com/photo-1556075798-4825dfaaf498?auto=format&fit=crop&w=800&q=60"
+               class="card-img-top" alt="Git and GitHub workflow" style="height: 220px; object-fit: cover;">
+          <div class="card-body d-flex flex-column">
+            <h5 class="card-title fw-bold text-danger">
+              <i class="bi bi-github me-2"></i>Git &amp; GitHub
+            </h5>
+            <p class="card-text text-secondary fs-6">
+              I track my work with Git, commit changes regularly and publish
+              projects to GitHub repositories.
+            </p>
+            <a href="#" class="btn btn-danger mt-auto align-self-start">
+              <i class="bi bi-box-arrow-up-right me-2"></i>View repository
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="bg-dark text-light pt-5 pb-3 mt-auto">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-12 col-md-4">
+          <h5 class="fw-bold"><i class="bi bi-code-slash me-2"></i>My website</h5>
+          <p class="text-white-50 small">
+            A Bootstrap 5 lab project showing a responsive navbar, card grid,
+            header and footer.
+          </p>
+        </div>
+
+        <div class="col-12 col-md-4">
+          <h5 class="fw-bold">Contact</h5>
+          <ul class="list-unstyled text-white-50 small mb-0">
+            <li class="mb-2"><i class="bi bi-geo-alt me-2"></i>Kohat, Pakistan</li>
+            <li class="mb-2"><i class="bi bi-envelope me-2"></i>yourname@example.com</li>
+            <li><i class="bi bi-telephone me-2"></i>+92 300 0000000</li>
+          </ul>
+        </div>
+
+        <div class="col-12 col-md-4">
+          <h5 class="fw-bold">Follow me</h5>
+          <a href="https://www.facebook.com" class="text-light fs-4 me-3" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+          <a href="https://www.linkedin.com" class="text-light fs-4 me-3" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+          <a href="https://www.instagram.com" class="text-light fs-4 me-3" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+          <a href="https://github.com" class="text-light fs-4" aria-label="GitHub"><i class="bi bi-github"></i></a>
+        </div>
+      </div>
+
+      <hr class="border-secondary mt-4">
+      <p class="text-center text-white-50 small mb-0">&copy; 2026 My website. All rights reserved.</p>
+    </div>
+  </footer>
+
+</body>
+</html>
